@@ -41,30 +41,6 @@ DOMAIN-SUFFIX,fututrade.com
 DOMAIN-SUFFIX,fututrustee.com
 DOMAIN-SUFFIX,cdn.futustatic.com
 DOMAIN-SUFFIX,qtlcdn.com
-DOMAIN-SUFFIX,futu.cn
-DOMAIN-SUFFIX,futu.link
-DOMAIN-SUFFIX,futu5.com
-DOMAIN-SUFFIX,futuau.com
-DOMAIN-SUFFIX,futuesop.com
-DOMAIN-SUFFIX,futufin.com
-DOMAIN-SUFFIX,futuhk.com
-DOMAIN-SUFFIX,futuhk1.com
-DOMAIN-SUFFIX,futuhk2.com
-DOMAIN-SUFFIX,futuhkapp.com
-DOMAIN-SUFFIX,futuhn.com
-DOMAIN-SUFFIX,futuholdings.com
-DOMAIN-SUFFIX,futuniuniu.com
-DOMAIN-SUFFIX,futunn.com
-DOMAIN-SUFFIX,futuoa.com
-DOMAIN-SUFFIX,futusg.com
-DOMAIN-SUFFIX,futustatic.com
-DOMAIN-SUFFIX,fututrade.com
-DOMAIN-SUFFIX,fututrustee.com
-DOMAIN-SUFFIX,moomoo.ca
-DOMAIN-SUFFIX,moomoo.com
-DOMAIN-SUFFIX,moomoobull.com
-DOMAIN-SUFFIX,moomooequity.com
-DOMAIN-SUFFIX,moomootrustee.com
 
 # Moomoo - app and account services
 DOMAIN-SUFFIX,moomoo.com
@@ -188,12 +164,16 @@ DOMAIN,openapi-trade.longbridge.cn
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
 DOMAIN-SUFFIX,tigerbrokers.com
+DOMAIN-SUFFIX,tigerbrokers.com.hk
 DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,tigerbrokers.nz
 DOMAIN-SUFFIX,tigerfintech.com
 DOMAIN-SUFFIX,skytigris.cn
+DOMAIN-SUFFIX,skytigris.com
 DOMAIN-SUFFIX,tradeup.com
 DOMAIN-SUFFIX,iotaskyt.com
+DOMAIN-SUFFIX,itigergrowtha.com
+DOMAIN-SUFFIX,tigrdw.com
 
 # Tiger Brokers - community and legacy domains
 DOMAIN-SUFFIX,laohu8.com
